@@ -1,0 +1,22 @@
+{
+    "name": "codevera-ai/wc-to-gpt",
+    "description": "Generates ChatGPT-compatible product feeds following OpenAI's Product Feed Specification.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0+",
+    "authors": [
+        {
+            "name": "Codevera",
+            "email": "info@codevera.ai",
+            "homepage": "https://codevera.ai"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "WC_To_GPT\\": "includes/"
+        }
+    }
+}

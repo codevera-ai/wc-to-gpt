@@ -1,0 +1,66 @@
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDE and editor files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+.project
+.settings/
+.buildpath
+*.code-workspace
+
+# Dependencies
+node_modules/
+vendor/
+composer.lock
+package-lock.json
+
+# Build and distribution
+dist/
+build/
+*.zip
+*.tar.gz
+
+# Generated feeds
+feeds/*.jsonl
+feeds/*.jsonl.gz
+feeds/*.temp.*
+
+# Keep protection files
+!feeds/.htaccess
+!feeds/index.php
+
+# Logs
+*.log
+logs/
+
+# Environment and config
+.env
+.env.*
+*.local
+
+# Test files
+tests/
+phpunit.xml
+phpcs.xml
+.phpunit.result.cache
+coverage/
+
+# Documentation (development only)
+docs/
+
+# WordPress specific
+wp-config.php
+debug.log
